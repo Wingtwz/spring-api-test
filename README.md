@@ -1,8 +1,10 @@
-- Pending
+### Pending
 
-Separate DTO-Entity logic.
-Add db docker creation.
-Add messaging queue.
+- Separate DTO-Entity logic.  
+- Add db docker creation.  
+- Add messaging queue.  
+
+---
 
 # Overview
 
