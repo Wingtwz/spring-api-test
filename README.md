@@ -1,3 +1,9 @@
+- Pending
+
+Separate DTO-Entity logic.
+Add db docker creation.
+Add messaging queue.
+
 # Overview
 
 The project is composed by two modules:
